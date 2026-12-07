@@ -2,6 +2,10 @@
 
 # Laravel Go Segment
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-segment?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-segment/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-segment/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-segment/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-segment?style=flat-square)](LICENSE.md)
+
 Segment client for [Laravel for Go](https://go.laravel.com): Tracking API (track, identify, page, batch) and Profile API (user traits and events).
 
 Go port of [jeffersongoncalves/laravel-segment](https://github.com/jeffersongoncalves/laravel-segment). A refused call is a `*segment.APIError`; a call whose setting is empty is a `*segment.MissingError` and sends nothing.
